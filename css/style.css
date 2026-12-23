@@ -1,0 +1,240 @@
+html {
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fff5e6;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* En-tête */
+header {
+    background: linear-gradient(135deg, #a52a2a, #d62828);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0 0 8px 0;
+    font-size: 36px;
+}
+
+header p {
+    margin: 0;
+    font-size: 17px;
+    color: #eae2b7;
+}
+
+/* Navigation */
+nav {
+    background-color: #1e293b;
+    border-bottom: 3px solid #fcbf49;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 24px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #a52a2a;
+    color: #fcbf49;
+}
+
+/* Contenu principal */
+main {
+    padding: 30px 20px;
+}
+
+section {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #a52a2a;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Images (index.html / général) */
+img {
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+/* Lien principal dans index.html (sans casser les boutons Bootstrap) */
+section > a:not(.btn) {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 11px 22px;
+    background-color: #a52a2a;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+section > a:not(.btn):hover {
+    background-color: #d62828;
+    transform: translateY(-2px);
+}
+
+/* Cartes avantages (index.html) */
+.avantages article {
+    display: inline-block;
+    width: 280px;
+    background-color: white;
+    border: 1px solid #e5d5c0;
+    border-top: 4px solid #fcbf49;
+    border-radius: 10px;
+    margin: 12px;
+    padding: 20px;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.avantages article:hover {
+    transform: translateY(-5px);
+}
+
+.avantages article h3 {
+    color: #a52a2a;
+    margin-top: 0;
+}
+
+/* Grille Bootstrap 5 (menu.html) */
+.row article {
+    text-align: left;
+}
+
+.row .card {
+    background-color: white;
+    border: 1px solid #e5d5c0;
+    border-top: 4px solid #fcbf49;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.row .card:hover {
+    transform: translateY(-6px);
+}
+
+.row .card-img-top {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.row .card-title {
+    color: #a52a2a;
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+/* Formulaire */
+form {
+    background-color: white;
+    width: 420px;
+    max-width: 100%;
+    margin: auto;
+    padding: 28px;
+    border: 1px solid #e5d5c0;
+    border-top: 5px solid #a52a2a;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: bold;
+    color: #1e293b;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #a52a2a;
+    outline: none;
+}
+
+textarea {
+    width: 95%;
+    height: 90px;
+}
+
+input[type="submit"] {
+    background-color: #a52a2a;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: #d62828;
+}
+
+input[type="reset"] {
+    background-color: #64748b;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    margin-left: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="reset"]:hover {
+    background-color: #475569;
+}
+
+/* Pied de page */
+footer {
+    background-color: #1e293b;
+    color: #eae2b7;
+    text-align: center;
+    padding: 18px;
+    border-top: 3px solid #a52a2a;
+}
